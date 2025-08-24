@@ -1,0 +1,5 @@
+nama = input("masukkan nama anda: ")
+umur = input("masukkan umur anda: ")
+tinggal = input("masukkan tempat tinggal anda: ")
+print("halo " + nama + ", umur anda " + umur + " tahun, tempat tinggal anda di " + tinggal)
+print("terima kasih!")
